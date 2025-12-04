@@ -145,3 +145,13 @@ Este projeto entrega:
 ✔  ML experimental integrado
 
 ✔  Arquitetura modular clara
+
+
+
+## Colaboradores
+
+Agradecimentos especiais às pessoas que contribuíram para o desenvolvimento deste projeto:
+
+- **[@marianebatista](https://github.com/MarianeBS/MarianeBS)**  
+- **[@juliadias](https://github.com/Juliasdg)**
+

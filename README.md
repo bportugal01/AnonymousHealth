@@ -152,6 +152,6 @@ Este projeto entrega:
 
 Agradecimentos especiais às pessoas que contribuíram para o desenvolvimento deste projeto:
 
-- **[@marianebatista](https://github.com/MarianeBS/MarianeBS)**  
-- **[@juliadias](https://github.com/Juliasdg)**
+- **Mariane Batista** — [github.com/MarianeBS](https://github.com/MarianeBS)
+- **Julia Dias** — [github.com/Juliasdg](https://github.com/Juliasdg)
 
